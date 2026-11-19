@@ -408,7 +408,7 @@ export default function App() {
                 "Aplikasikan leather conditioner tipis setiap 3–6 bulan agar kulit tetap lentur dan tidak mudah retak.",
               ],
             ].map(([number, title, body], index) => (
-              <article key={number} className={care - item}>
+              <article key={number} className="care-item">
                 <button onClick={() => setCareOpen(careOpen === index ? null : index)}>
                   <span>{number}</span>
                   <h3>{title}</h3>
