@@ -377,6 +377,105 @@ export default function App() {
           </div>
         </section>
 
+        <section className="philosophy" id="philosophy">
+          <div className="philosophy-title">
+            <p className="eyebrow light">Brand philosophy</p>
+            <h2>
+              <span>P</span>
+              <span>
+                Brand
+                <br />
+                philosophy
+              </span>
+            </h2>
+            <p className="philosophy-number">01 — Our principle</p>
+          </div>
+          <div className="philosophy-image">
+            <img
+              src="/assets/reven/philosophy.png"
+              alt="Detail tas kulit Reven yang sedang digunakan"
+            />
+          </div>
+          <div className="philosophy-copy">
+            <p className="eyebrow light">The Reven Gentleman</p>
+            <h3>Gentleman by Principle.</h3>
+            <p className="philosophy-lead">
+              Gentleman sebagai prinsip,
+              <br />
+              bukan sekadar penampilan.
+            </p>
+            <p>
+              Bagi Reven Leather, Gentleman bukan hanya tentang bagaimana seorang pria
+              berpenampilan, tetapi juga tentang bagaimana ia bersikap, bertanggung jawab, dan
+              memegang prinsip dalam setiap tindakannya.
+            </p>
+            <p>
+              Filosofi ini menjadi dasar bagi Reven dalam menciptakan produk, menjaga keaslian
+              material, menjalankan bisnis, serta membangun hubungan dengan pelanggan dan setiap
+              individu yang menjadi bagian dari perjalanan brand.
+            </p>
+            <blockquote>Integritas dalam sikap. Karakter dalam setiap karya.</blockquote>
+          </div>
+        </section>
+
+        <section className="commitment section-pad" id="commitment">
+          <div className="commitment-image">
+            <img
+              src="/assets/reven/commitment.png"
+              alt="Tangan memegang detail dompet kulit Reven"
+            />
+            <span>Authentic material · Local craft</span>
+          </div>
+          <div className="commitment-copy">
+            <p className="eyebrow">Our commitment</p>
+            <h2>
+              Bertumbuh bersama,
+              <br />
+              <em>menjaga yang bermakna.</em>
+            </h2>
+            <p className="commitment-intro">
+              Reven Leather berkomitmen menghadirkan produk kulit yang mengedepankan keaslian
+              material, kualitas pengerjaan, dan nilai guna jangka panjang.
+            </p>
+            <div className="commitment-points">
+              <article>
+                <span>01</span>
+                <div>
+                  <h3>Jaminan keaslian & perawatan</h3>
+                  <p>
+                    Garansi keaslian kulit serta layanan perawatan dan perbaikan gratis selama satu
+                    tahun sesuai ketentuan.
+                  </p>
+                </div>
+              </article>
+              <article>
+                <span>02</span>
+                <div>
+                  <h3>Keberlanjutan kerajinan lokal</h3>
+                  <p>
+                    Investasi pada fasilitas, peralatan, dan keterampilan untuk memperkuat industri
+                    kerajinan kulit lokal.
+                  </p>
+                </div>
+              </article>
+              <article>
+                <span>03</span>
+                <div>
+                  <h3>Regenerasi pengrajin</h3>
+                  <p>
+                    Pelatihan pengrajin muda agar keterampilan tidak berhenti pada satu generasi,
+                    tetapi terus diwariskan dan dikembangkan.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <p className="commitment-note">
+              Bagi Reven, pertumbuhan bukan hanya tentang seberapa luas pasar yang dijangkau,
+              tetapi tentang kesempatan dan nilai bagi orang-orang di dalamnya.
+            </p>
+          </div>
+        </section>
+
         <section className="care section-pad" id="care">
           <div className="care-heading">
             <p className="eyebrow">Leather care guide</p>
@@ -394,28 +493,60 @@ export default function App() {
             {[
               [
                 "01",
-                "Bersihkan secara berkala",
-                "Gunakan kain lembut yang sedikit lembap untuk mengangkat debu. Hindari tisu basah dan bahan kimia keras.",
+                "Cara merawat",
+                [
+                  "Hindari paparan sinar matahari langsung dan suhu panas berlebihan.",
+                  "Jauhkan tas dari benda tajam yang dapat menyebabkan goresan.",
+                  "Bersihkan debu secara rutin menggunakan kain lembut dan kering.",
+                  "Hindari kontak langsung dengan parfum, alkohol, dan bahan kimia.",
+                ],
               ],
               [
                 "02",
-                "Jaga dari lembap berlebih",
-                "Simpan di area berventilasi baik. Jika terkena air, biarkan kering alami tanpa pengering atau panas langsung.",
+                "Cara membersihkan",
+                [
+                  "Gunakan kain lembut atau sikat berbulu halus sesuai karakter permukaan kulit.",
+                  "Bersihkan noda perlahan tanpa menggosok permukaan terlalu keras.",
+                  "Hindari merendam tas atau menggunakan air secara berlebihan.",
+                  "Gunakan cairan pembersih khusus kulit yang sesuai dengan jenis material.",
+                ],
               ],
               [
                 "03",
-                "Kondisikan kulit",
-                "Aplikasikan leather conditioner tipis setiap 3–6 bulan agar kulit tetap lentur dan tidak mudah retak.",
+                "Cara menyimpan",
+                [
+                  "Isi bagian dalam tas dengan kertas bebas tinta agar bentuknya tetap terjaga.",
+                  "Simpan di dalam dust bag pada tempat kering dengan sirkulasi udara yang baik.",
+                  "Hindari kantong plastik tertutup dan jangan menumpuk benda berat di atas produk.",
+                  "Keluarkan dan angin-anginkan produk secara berkala saat tidak digunakan.",
+                ],
               ],
-            ].map(([number, title, body], index) => (
-              <article key={number} className={care - item}>
+              [
+                "04",
+                "A little reminder",
+                [
+                  "Variasi warna, tekstur, dan gurat alami bukanlah cacat, melainkan karakter kulit asli.",
+                  "Kulit akan membentuk patina dan menjadi semakin personal seiring pemakaian.",
+                  "Uji produk perawatan pada area tersembunyi sebelum diaplikasikan menyeluruh.",
+                  "Untuk noda berat atau kerusakan, percayakan perawatan kepada tenaga profesional.",
+                ],
+              ],
+            ].map(([number, title, tips], index) => (
+              <article key={number as string} className="care-item">
                 <button onClick={() => setCareOpen(careOpen === index ? null : index)}>
                   <span>{number}</span>
                   <h3>{title}</h3>
                   {careOpen === index ? <Minus /> : <Plus />}
                 </button>
                 <div className={careOpen === index ? "care-answer open" : "care-answer"}>
-                  <p>{body}</p>
+                  <ol>
+                    {(tips as string[]).map((tip, tipIndex) => (
+                      <li key={tip}>
+                        <span>{String(tipIndex + 1).padStart(2, "0")}</span>
+                        <p>{tip}</p>
+                      </li>
+                    ))}
+                  </ol>
                 </div>
               </article>
             ))}
