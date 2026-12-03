@@ -684,7 +684,9 @@ h2 em {
   background: var(--paper);
 }
 .commitment-image {
-  min-height: 760px;
+  width: min(100%, 520px);
+  aspect-ratio: 2 / 3;
+  place-self: center end;
   position: relative;
   overflow: hidden;
 }
@@ -699,7 +701,6 @@ h2 em {
   height: 100%;
   position: absolute;
   object-fit: cover;
-  filter: saturate(0.7) contrast(1.04);
 }
 .commitment-image span {
   position: absolute;
@@ -1302,9 +1303,6 @@ footer {
     grid-template-columns: 0.85fr 1.15fr;
     gap: 6vw;
   }
-  .commitment-image {
-    min-height: 680px;
-  }
   .care {
     grid-template-columns: 1fr;
   }
@@ -1488,7 +1486,11 @@ footer {
     gap: 60px;
   }
   .commitment-image {
-    min-height: 530px;
+    aspect-ratio: 4 / 5;
+    justify-self: center;
+  }
+  .commitment-image img {
+    object-position: center 72%;
   }
   .commitment-copy h2 {
     font-size: 43px;

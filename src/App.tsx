@@ -417,8 +417,9 @@ export default function App() {
         <section className="commitment section-pad" id="commitment">
           <div className="commitment-image">
             <img
-              src="/assets/reven/commitment.png"
-              alt="Tangan memegang detail dompet kulit Reven"
+              src="/assets/reven/commitment-bag.webp"
+              alt="Seseorang membuka ritsleting tas kulit cokelat Reven"
+              loading="lazy"
             />
             <span>Authentic material · Local craft</span>
           </div>
