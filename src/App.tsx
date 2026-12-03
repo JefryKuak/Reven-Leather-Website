@@ -86,7 +86,7 @@ const Instagram = (props: IconProps) => (
 );
 
 const IMG = {
-  hero: "https://images.unsplash.com/photo-1613482184972-f9c1022d0928?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw2fHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+  hero: "/assets/d2e47.png",
   bag: "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
   sling:
     "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -239,7 +239,7 @@ export default function App() {
 
       <main>
         <section className="hero" id="home">
-          <img src={IMG.hero} alt="Pria membawa tas kulit cokelat" />
+          <img src={IMG.hero} alt="Tas selempang kulit cokelat Reven di atas meja kayu" />
           <div className="hero-shade" />
           <div className="hero-content">
             <p className="eyebrow light">Handcrafted in Malang · Est. 2014</p>
@@ -261,7 +261,6 @@ export default function App() {
             <i />
             <span>03</span>
           </div>
-          <p className="photo-credit">Foto: Martin / Unsplash</p>
         </section>
 
         <section className="manifesto section-pad">
