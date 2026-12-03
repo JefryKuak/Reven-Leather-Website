@@ -88,13 +88,10 @@ const Instagram = (props: IconProps) => (
 const IMG = {
   logo: "/assets/3899c.png",
   hero: "/assets/d2e47.png",
-  bag: "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-  sling:
-    "https://images.unsplash.com/photo-1600857062241-98e5dba7f214?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwyfHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-  satchel:
-    "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwzfHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-  wallet:
-    "https://images.unsplash.com/photo-1627123424574-724758594e93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxicm93biUyMGxlYXRoZXIlMjB3YWxsZXQlMjBwcm9kdWN0fGVufDF8fHx8MTc5NTA4NjIyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+  bag: "/assets/689ce.png",
+  sling: "/assets/81606.png",
+  satchel: "/assets/b39fe.png",
+  wallet: "/assets/reven/commitment.png",
   workshop:
     "https://images.unsplash.com/photo-1628483211662-9bcc692c46dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwY3JhZnRzbWFuJTIwd29ya3Nob3B8ZW58MXx8fHwxNzk1MDg2MjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
 };
@@ -328,7 +325,7 @@ export default function App() {
                   onClick={() => setSelected(product)}
                   aria-label={`Lihat ${product.name}`}
                 >
-                  <img src={product.image} alt={product.name} />
+                  <img src={product.image} alt={product.name} loading="lazy" decoding="async" />
                   {product.badge && <span className="product-badge">{product.badge}</span>}
                   <span className="quick-view">
                     Lihat detail <Arrow />
