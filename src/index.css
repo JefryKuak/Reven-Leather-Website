@@ -104,27 +104,21 @@
   position: relative;
   z-index: 20;
 }
-.logo-placeholder {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  text-align: left;
+.brand-home {
+  flex-shrink: 0;
+  padding: 0;
   border: 0;
   background: transparent;
 }
-.logo-placeholder span {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border: 1px dashed #99948a;
-  font-size: 8px;
-  letter-spacing: 0.12em;
-  color: #868178;
+.brand-logo {
+  display: block;
+  width: 136px;
+  height: auto;
 }
-.logo-placeholder strong {
-  font: 700 15px/0.9 "Manrope";
-  letter-spacing: 0.17em;
+.brand-logo-panel {
+  width: fit-content;
+  padding: 4px 8px;
+  background: var(--cream);
 }
 .nav {
   display: flex;
@@ -915,10 +909,6 @@ footer {
   gap: 55px;
   padding-bottom: 65px;
 }
-.footer-logo span {
-  border-color: #66645e;
-  color: #8e8b84;
-}
 .footer-brand p,
 .footer-main p {
   color: #8f8c85;
@@ -1255,12 +1245,8 @@ footer {
   .header {
     height: 70px;
   }
-  .logo-placeholder strong {
-    font-size: 13px;
-  }
-  .logo-placeholder span {
-    width: 35px;
-    height: 35px;
+  .brand-home .brand-logo {
+    width: 116px;
   }
   .header-actions {
     gap: 15px;
@@ -1382,9 +1368,6 @@ footer {
   }
   .header {
     padding: 0 18px;
-  }
-  .header .logo-placeholder span {
-    display: none;
   }
   .header-actions button:first-child {
     display: none;

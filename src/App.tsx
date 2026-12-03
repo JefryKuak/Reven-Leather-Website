@@ -86,6 +86,7 @@ const Instagram = (props: IconProps) => (
 );
 
 const IMG = {
+  logo: "/assets/3899c.png",
   hero: "/assets/d2e47.png",
   bag: "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHw3fHxsZWF0aGVyJTIwYmFnfGVufDF8fHx8MTc5NTA4NjIxNHww&ixlib=rb-4.1.0&q=80&w=1080",
   sling:
@@ -97,6 +98,10 @@ const IMG = {
   workshop:
     "https://images.unsplash.com/photo-1628483211662-9bcc692c46dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwY3JhZnRzbWFuJTIwd29ya3Nob3B8ZW58MXx8fHwxNzk1MDg2MjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
 };
+
+const BrandLogo = ({ alt = "Reven Leather" }: { alt?: string }) => (
+  <img className="brand-logo" src={IMG.logo} alt={alt} width={300} height={137} />
+);
 
 const products = [
   {
@@ -191,16 +196,11 @@ export default function App() {
           <Menu />
         </button>
         <button
-          className="logo-placeholder"
+          className="brand-home"
           onClick={() => scrollTo("home")}
-          aria-label="Kembali ke beranda"
+          aria-label="Reven Leather — kembali ke beranda"
         >
-          <span>LOGO</span>
-          <strong>
-            REVEN
-            <br />
-            LEATHER
-          </strong>
+          <BrandLogo alt="" />
         </button>
         <nav className="nav" aria-label="Navigasi utama">
           <button onClick={() => scrollTo("home")}>Beranda</button>
@@ -573,13 +573,8 @@ export default function App() {
       <footer>
         <div className="footer-main">
           <div className="footer-brand">
-            <div className="logo-placeholder footer-logo">
-              <span>LOGO</span>
-              <strong>
-                REVEN
-                <br />
-                LEATHER
-              </strong>
+            <div className="brand-logo-panel">
+              <BrandLogo />
             </div>
             <p>
               Authentic leather goods,
@@ -626,13 +621,8 @@ export default function App() {
           >
             <Close />
           </button>
-          <div className="logo-placeholder footer-logo">
-            <span>LOGO</span>
-            <strong>
-              REVEN
-              <br />
-              LEATHER
-            </strong>
+          <div className="brand-logo-panel">
+            <BrandLogo />
           </div>
           <nav>
             <button onClick={() => scrollTo("home")}>Beranda</button>
