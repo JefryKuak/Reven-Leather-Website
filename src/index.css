@@ -529,14 +529,16 @@ h2 em {
 }
 
 .story {
+  --story-bg: #1c1b18;
   display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  background: #1c1b18;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  background: var(--story-bg);
   color: white;
   min-height: 700px;
 }
 .story-image {
   position: relative;
+  width: 100%;
   min-height: 600px;
   aspect-ratio: 6 / 5;
   align-self: stretch;
@@ -550,8 +552,16 @@ h2 em {
   object-fit: cover;
   object-position: center 38%;
 }
+.story-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to right, transparent 68%, var(--story-bg));
+}
 .story-image p {
   position: absolute;
+  z-index: 1;
   bottom: 22px;
   left: 25px;
   writing-mode: vertical-rl;
@@ -1277,10 +1287,13 @@ footer {
     grid-template-columns: repeat(2, 1fr);
   }
   .story {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .story-image {
     min-height: 520px;
+  }
+  .story-image::after {
+    background: linear-gradient(to bottom, transparent 72%, var(--story-bg));
   }
   .story-copy {
     padding: 90px 8vw;
