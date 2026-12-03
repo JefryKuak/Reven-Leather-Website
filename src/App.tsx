@@ -92,8 +92,7 @@ const IMG = {
   sling: "/assets/81606.png",
   satchel: "/assets/b39fe.png",
   wallet: "/assets/reven/commitment.png",
-  workshop:
-    "https://images.unsplash.com/photo-1628483211662-9bcc692c46dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwY3JhZnRzbWFuJTIwd29ya3Nob3B8ZW58MXx8fHwxNzk1MDg2MjI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+  story: "/assets/reven/malang-story.webp",
 };
 
 const BrandLogo = ({ alt = "Reven Leather" }: { alt?: string }) => (
@@ -348,7 +347,11 @@ export default function App() {
 
         <section className="story" id="story">
           <div className="story-image">
-            <img src={IMG.workshop} alt="Peralatan dan proses kerajinan kulit" />
+            <img
+              src={IMG.story}
+              alt="Dua pria melihat tas kulit cokelat Reven"
+              loading="lazy"
+            />
             <p>Malang, Jawa Timur</p>
           </div>
           <div className="story-copy">
