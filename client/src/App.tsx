@@ -104,6 +104,11 @@ const IMG = {
   commitment: "/assets/bertumbuh-bersama.JPG",
 };
 
+// Leave the base empty in local development to use Vite's /api proxy.
+// In production, VITE_API_URL points to the separately deployed Express server.
+const apiBaseUrl = (import.meta.env.VITE_API_URL ?? "").trim().replace(/\/+$/, "");
+const apiUrl = (path: string) => `${apiBaseUrl}${path}`;
+
 const BrandLogo = ({ alt = "Reven Leather" }: { alt?: string }) => (
   <img className="brand-logo" src={IMG.logo} alt={alt} width={300} height={137} />
 );
@@ -188,7 +193,7 @@ export default function App() {
 
     const loadProducts = async () => {
       try {
-        const response = await fetch("/api/products", { signal: controller.signal });
+        const response = await fetch(apiUrl("/api/products"), { signal: controller.signal });
         if (!response.ok) throw new Error("Katalog tidak dapat dimuat.");
 
         const data: unknown = await response.json();
@@ -239,7 +244,7 @@ export default function App() {
     setIsSubscribing(true);
 
     try {
-      const response = await fetch("/api/newsletter", {
+      const response = await fetch(apiUrl("/api/newsletter"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email: newsletterEmail }),
