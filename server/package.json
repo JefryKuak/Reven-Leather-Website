@@ -1,0 +1,14 @@
+{
+  "name": "@reven-leather/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file-if-exists=../.env --watch src/index.js",
+    "start": "node --env-file-if-exists=../.env src/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "express": "^5.1.0"
+  }
+}
