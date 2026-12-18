@@ -595,18 +595,6 @@ h2 em {
   margin: 0 0 14px;
   max-width: 520px;
 }
-.button-outline {
-  margin-top: 28px;
-  align-self: flex-start;
-  color: white;
-  border-color: #5a5751;
-  background: transparent;
-}
-.button-outline:hover {
-  background: white;
-  color: var(--ink);
-}
-
 .philosophy {
   display: grid;
   grid-template-columns: 0.75fr 0.9fr 1.1fr;

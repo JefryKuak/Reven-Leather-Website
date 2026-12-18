@@ -89,6 +89,12 @@ const Instagram = (props: IconProps) => (
     <path d="M17.5 6.5h.01" />
   </Icon>
 );
+const TikTok = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M14 4v9.1a4.35 4.35 0 1 1-3-4.13" />
+    <path d="M14 4c.78 2.34 2.54 3.88 5 4.08" />
+  </Icon>
+);
 
 const IMG = {
   logo: "/assets/RevenLogo.png",
@@ -482,9 +488,6 @@ export default function App() {
               Setiap gurat, patina, dan jahitan akan merekam cerita pemiliknya—menjadikannya
               benar-benar milik Anda.
             </p>
-            <button className="button button-outline">
-              Kenali Reven Leather <Arrow />
-            </button>
           </div>
         </section>
 
@@ -717,8 +720,21 @@ export default function App() {
               <br />
               Bululawang, Malang
             </p>
-            <a className="social" href="https://instagram.com" target="_blank" rel="noreferrer">
+            <a
+              className="social"
+              href="https://www.instagram.com/revenleather"
+              target="_blank"
+              rel="noreferrer"
+            >
               <Instagram /> @revenleather
+            </a>
+            <a
+              className="social"
+              href="https://www.tiktok.com/@revenleather"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <TikTok /> @revenleather
             </a>
           </div>
         </div>
